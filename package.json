@@ -1,0 +1,29 @@
+{
+  "name": "data-scraper",
+  "version": "1.0.0",
+  "description": "A powerful web scraping application built with Angular and Node.js",
+  "main": "backend/server.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "web-scraping",
+    "data-extraction",
+    "angular",
+    "nodejs",
+    "express",
+    "scraper"
+  ],
+  "author": "Akash Pandey <akashdeep9226@gmail.com>",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/data-scraper.git"
+  }
+}
+
